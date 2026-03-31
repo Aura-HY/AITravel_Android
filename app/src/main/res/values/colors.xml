@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础颜色 -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- 主色调 - 现代蓝色渐变 -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_variant">#3730A3</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="primary_dark">#312E81</color>
+
+    <!-- 次要色调 - 温暖橙色 -->
+    <color name="secondary">#F59E0B</color>
+    <color name="secondary_variant">#D97706</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_light">#FBBF24</color>
+
+    <!-- 背景色 - 柔和灰白 -->
+    <color name="background">#F8FAFC</color>
+    <color name="background_dark">#F1F5F9</color>
+    <color name="on_background">#1E293B</color>
+
+    <!-- 表面色 - 纯白卡片 -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="on_surface">#1E293B</color>
+
+    <!-- 错误色 -->
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- 成功色 -->
+    <color name="success">#10B981</color>
+    <color name="success_light">#D1FAE5</color>
+
+    <!-- 警告色 -->
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FEF3C7</color>
+
+    <!-- 信息色 -->
+    <color name="info">#3B82F6</color>
+    <color name="info_light">#DBEAFE</color>
+
+    <!-- 文字颜色 -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="text_light">#CBD5E1</color>
+
+    <!-- 分割线和边框 -->
+    <color name="divider">#E2E8F0</color>
+    <color name="border">#E2E8F0</color>
+    <color name="border_light">#F1F5F9</color>
+
+    <!-- 卡片背景 -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#0A000000</color>
+
+    <!-- 输入框背景 -->
+    <color name="input_background">#F1F5F9</color>
+    <color name="input_border">#E2E8F0</color>
+    <color name="input_focus_border">#4F46E5</color>
+
+    <!-- 地图路线颜色 -->
+    <color name="map_route_walking">#10B981</color>
+    <color name="map_route_bus">#3B82F6</color>
+    <color name="map_route_driving">#F59E0B</color>
+    <color name="map_marker">#EF4444</color>
+    <color name="map_marker_selected">#4F46E5</color>
+
+    <!-- 渐变色 -->
+    <color name="gradient_start">#4F46E5</color>
+    <color name="gradient_end">#7C3AED</color>
+
+    <!-- 按钮颜色 -->
+    <color name="button_primary">#4F46E5</color>
+    <color name="button_primary_pressed">#3730A3</color>
+    <color name="button_secondary">#F1F5F9</color>
+    <color name="button_secondary_text">#4F46E5</color>
+
+    <!-- 聊天气泡颜色 -->
+    <color name="chat_user_bg">#4F46E5</color>
+    <color name="chat_user_text">#FFFFFF</color>
+    <color name="chat_ai_bg">#F1F5F9</color>
+    <color name="chat_ai_text">#1E293B</color>
+
+    <!-- 天气图标颜色 -->
+    <color name="weather_sunny">#F59E0B</color>
+    <color name="weather_cloudy">#94A3B8</color>
+    <color name="weather_rainy">#3B82F6</color>
+
+    <!-- 底部导航栏 -->
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="bottom_nav_active">#4F46E5</color>
+    <color name="bottom_nav_inactive">#94A3B8</color>
+
+    <!-- 悬浮按钮 -->
+    <color name="fab_bg">#4F46E5</color>
+    <color name="fab_bg_pressed">#3730A3</color>
+</resources>

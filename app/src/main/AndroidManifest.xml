@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="AI旅游规划助手"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AITravelPlanner"
+        tools:targetApi="31">
+        
+        <!-- 高德地图 API Key -->
+        <meta-data
+            android:name="com.amap.api.v2.apikey"
+            android:value="880e7683eb17511917be15cc4de05357" />
+        
+        <!-- 高德定位服务 -->
+        <service android:name="com.amap.api.location.APSService" />
+        
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="AI旅游规划助手">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <activity
+            android:name=".TravelDetailActivity"
+            android:exported="false"
+            android:label="旅游攻略详情"
+            android:parentActivityName=".MainActivity" />
+        
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false"
+            android:label="历史记录"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".TravelServiceActivity"
+            android:exported="false"
+            android:label="旅行服务"
+            android:parentActivityName=".MainActivity" />
+
+        <service
+            android:name=".service.LocationService"
+            android:exported="false" />
+    </application>
+
+</manifest>
